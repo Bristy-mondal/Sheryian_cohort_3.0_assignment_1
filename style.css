@@ -1,0 +1,427 @@
+@font-face {
+    font-family: playfair;
+    src: url('./fonts/Playfair_Display/PlayfairDisplay-VariableFont_wght.ttf');
+}
+@font-face {
+    font-family: inter;
+    src: url("./fonts/Inter/Inter-VariableFont_opsz,wght.ttf") format("truetype");
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'helvetica neue';
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-image: url('./images/background_image.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position:relative;
+}
+.content{
+    position: absolute;
+    top: 4%;
+    right: 5%;
+    bottom: 4%;
+    left: 8%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+/* navigation bar  */
+.content nav{
+    height: 8%;
+    width: 100%;
+    display: flex;
+    padding: 10px 0;
+    margin-bottom: 10px;
+    justify-content: space-between;
+}
+.content nav .logo{
+    height: 100%;
+    width: 8%;
+}
+.content nav .center{
+    height: 100%;
+    width: 45%;
+    padding-top: 12px;
+    padding-right:50px ;
+    display: flex;
+    justify-content: space-around;
+}
+.content nav .right{
+    height: 100%;
+    width: 15%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between ;
+    padding:0 7px 0 100px;
+}
+.content nav .center p{
+    font-family: "inter", sans-serif;
+    font-size: 12px;
+}
+.content nav .center p:hover{
+    border-bottom: 2px solid #888d7a;;
+}
+.content nav .right span i:hover{
+    font-size:24px ;
+}
+.content nav .right span{
+    position: relative;
+}
+.content nav .right span i{
+    font-size: 22px;
+}
+.content nav .right span .notification{
+    background-color:#5F654D;
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 15%;
+    left: 60%;
+}
+.content nav .right span .notification p{
+    color: white;
+    font-size: 7px;
+    font-family: "inter",sans-serif;
+}
+
+/* hero section */
+.content main{
+    flex: 1;  /* take the ramining available space  */
+    min-height: 0;/* prevent overflow issue when flex item needed to shrink  */
+    width: 100%; 
+    display: flex;
+    justify-content: space-between ;
+}
+.content main .text1{
+    height: 100%;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.content main .text1 .icon{
+    height: fit-content;
+    width: 50%;
+    position: relative;
+}
+.content main .text1 .icon span{
+    font-size: 25px;
+    color: #5F654D;
+}
+.content main .text1 .icon p{
+    position: absolute;
+    top: 5px;
+    left: 35px;
+    font-family: "inter", sans-serif;
+    font-size: 12px;
+    letter-spacing:2px ;
+    color: #5F654D;
+}
+.content main .text1 h1{
+    font-family: "playfair",serif;
+    height: fit-content;
+    width: 100%;
+    margin: 0;
+    line-height: 0.9;
+    font-size: 90px;
+}
+.content main .text1 .line{
+    width: 18%;
+    height: 3px;
+    background-color:#5F654D;
+}
+.content main .text1 .para1 p{
+    font-family: "inter" , sans-serif;
+    font-size: 13px;
+
+}
+.content main .text1 .colors{
+    position: relative;
+    height: fit-content;
+    width: 50%;
+    display: flex;
+    gap: 15px;
+}
+.content main .text1 .colors h4{
+    font-family: "inter", sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+}
+.content main .text1 .colors .color_circles{
+    height: fit-content;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+.content main .text1 .colors .color_circles .olive{
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-color:#5F654D;    
+}
+.content main .text1 .colors .color_circles .cream{
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-color: rgb(223, 206, 174);    
+}
+.content main .text1 .colors .color_circles .pink{
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-color: rgb(196, 134, 144);    
+}
+.content main .text1 .details .heading{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 5px;
+}
+.content main .text1 .details .heading h4{
+    font-family: "inter", sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+}
+.content main .text1 .details .heading .dash1{
+    width: 15px;
+    height: 2px;
+    background-color: #888d7a;
+}
+.content main .text1 .details p {
+     font-family: "inter" , sans-serif;
+    font-size: 11px;
+}
+.content main .text2{
+    height: 100%;
+    width: 6%;
+    position: relative;
+}
+.content main .text2 .textbox{
+    height: 100%;
+    writing-mode: sideways-lr;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    position: absolute;
+    right: 0;
+    
+}
+.content main .text2 .textbox .dash2{
+    height: 18%;
+    width: 3px;
+    background-color:#5F654D;
+}
+.content main .text2 .textbox h2{
+    writing-mode: sideways-lr;
+    font-family: "inter",sans-serif;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+
+.content main .hero_image{
+    height:100% ;
+    width: 40% ;
+    border-radius: 30px;
+    box-shadow: 1px 1px 5px 1px rgba(0, 0, 0, 0.3);
+    position:relative;
+}
+.content main .cards{
+    height: 100%;
+    width: 10% ;
+    padding: 10px 7px 20px 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.content main .hero_image img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 30px;
+}
+.content main .hero_image .promote{
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0;
+}
+.content main .hero_image .promote .price{
+    width: 70px;
+    height: 35px;
+    background-color: white;
+    position: absolute;
+    top: 25px;
+    left: 15px;
+    border-radius:15px ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 1px 1px 2px 1px rgba(0, 0, 0, 0.3);
+}
+.content main .hero_image .promote .price p{
+    font-family: "inter",sans-serif;
+    font: 12px;
+    font-weight: 600;
+    
+}
+.content main .hero_image .promote .rating {
+    width: 160px;
+    height: 35px;
+    border-radius: 15px;
+    background-color: white;
+    position: absolute;
+    right: 15px;
+    top: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    box-shadow: 1px 1px 2px 1px rgba(0, 0, 0, 0.3);
+}
+.content main .hero_image .promote .rating p {
+    font-family: "inter",sans-serif;
+    font-size: 12px;
+
+}
+.content main .hero_image .promote .rating span i{
+    font-size: 10px;
+    color: #888d7a;
+}
+.content main .hero_image .promote button {
+    width: 120px;
+    height: 120px;
+    background-color: #5F654D;
+    position: absolute;
+    bottom: 25px;
+    right: -5%;
+    border-radius: 50%;
+    border: none;
+    box-shadow: 1px 1px 2px 1px rgba(0, 0, 0, 0.3);
+}
+.content main .hero_image .promote button:active{
+    background-color: #3d4230;
+    width: 100px;
+    height: 100px;
+}
+
+.content main .hero_image .promote .add_button span i{
+    font-size: 22px; 
+    color: white;
+}
+.content main .hero_image .promote .add_button p{
+    font-family: "inter", sans-serif;
+    color: white;
+    margin-top: 10px;
+    font-size: 12px;
+}
+.content main .cards .cards_image{
+    width: 100%;
+    height: 22%;
+    border-radius: 20px;
+    padding: 2px;
+    box-shadow: 1px 1px 2px 1px rgba(0, 0, 0, 0.3);
+}
+.content main .cards .cards_image:hover{
+    border: 2px solid #5F654D;
+}
+.content main .cards .cards_image img{
+    height: 100%;
+    width: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+    object-position: center;
+}
+/* last section  */
+.content section{
+    height: 13%;
+    width: 90%;
+    position: relative;
+}
+.content section .part1{
+    height: 100%;
+    width: 39%;
+    margin-right:5% ;
+    display: flex;
+}
+.content section .part1 .features{
+    height:100% ;
+    width:33.33%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+}
+.content section .part1 #circle1{
+    border-right: 2px solid #cacec0;
+}
+.content section .part1 #circle2{
+    border-right: 2px solid #cacec0;
+}
+.content section .part1 .features .back_circle{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    background-color: #cacec0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.content section .part1 .features .back_circle span i{
+    font-size: 25px;
+    color: #5F654D;
+}
+.content section .part1 .features p{
+    font-family: "inter",sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+}
+.content section .part2{
+    height: 65%;
+    width:52%;
+    top:0;
+    left: 46%;
+    position: absolute;
+    border-radius: 15px;
+    display: flex;
+    padding: 10px;
+    box-shadow: 1px 1px 5px 1px rgba(0, 0, 0, 0.3);
+    
+}
+.content section .part2 .policy{
+    height: 100%;
+    width: 33.33%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+}
+.content section .part2 #first{
+    border-right: 2px solid #cacec0;
+}
+.content section .part2 #second{
+    border-right: 2px solid #cacec0;
+}
+.content section .part2 .policy span i {
+    font-size: 25px;
+    color: #888d7a;
+}
+.content section .part2 .policy p{
+    font-family: "inter", sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+}
